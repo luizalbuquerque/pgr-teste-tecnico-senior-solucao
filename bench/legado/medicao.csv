@@ -1,0 +1,8 @@
+rota,http,consultas_sql,media_ms,p50_ms,max_ms,bytes
+/health,200,1,8.0,7.9,8.3,140
+/api/reunioes,200,61,435.9,430.9,456.3,5580
+/api/dashboard/1,200,96,704.9,696.5,730.3,18727
+/api/piaps,200,45,367.9,367.8,382.3,12330
+/api/escalonamentos,200,20,140.7,139.9,143.3,6050
+/api/reunioes/1/resumo,200,28,200.5,198.9,209.9,3196
+/api/reunioes/999999/resumo,404,,8.5,8.3,9.4,43
