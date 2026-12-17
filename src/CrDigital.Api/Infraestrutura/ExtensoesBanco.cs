@@ -1,4 +1,5 @@
 using CrDigital.Api.Configuracao;
+using CrDigital.Api.Infraestrutura.Leitura;
 using Npgsql;
 
 namespace CrDigital.Api.Infraestrutura;
@@ -14,6 +15,11 @@ public static class ExtensoesBanco
             construtor.UseLoggerFactory(provedor.GetRequiredService<ILoggerFactory>());
             return construtor.Build();
         });
+
+        servicos.AddSingleton<RepositorioReunioes>();
+        servicos.AddSingleton<RepositorioDashboard>();
+        servicos.AddSingleton<RepositorioPiaps>();
+        servicos.AddSingleton<RepositorioEscalonamentos>();
 
         return servicos;
     }

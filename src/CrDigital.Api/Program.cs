@@ -22,6 +22,11 @@ var app = builder.Build();
 
 app.UsarTratamentoErros();
 app.MapearSaude();
+app.MapearReunioes();
+app.MapearDashboard();
+app.MapearOcorrencias();
 app.MapearRotaNaoEncontrada();
 
 app.Run();
+
+public partial class Program;
