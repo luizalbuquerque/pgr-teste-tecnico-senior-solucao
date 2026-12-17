@@ -1,4 +1,4 @@
-$ErrorActionPreference = 'Stop'
+﻿$ErrorActionPreference = 'Stop'
 $Root = Split-Path -Parent (Split-Path -Parent $MyInvocation.MyCommand.Path)
 $Compose = Join-Path $Root 'docker-compose.yml'
 $Arquivo = Join-Path $Root 'sql/indices.sql'

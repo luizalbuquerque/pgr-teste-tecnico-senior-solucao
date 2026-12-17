@@ -1,4 +1,4 @@
-param(
+﻿param(
   [int]$Porta = 3300,
   [int]$Repeticoes = 20,
   [int]$Aquecimento = 3,
