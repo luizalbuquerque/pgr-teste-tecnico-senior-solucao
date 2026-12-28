@@ -2,7 +2,7 @@
 
 Nova implementação do backend do CR Digital em .NET 10, substituindo a aplicação de referência em `legado/`. Mesmas rotas, mesmas variáveis de ambiente, mesmo banco; uma ida ao banco por requisição em vez de dezenas.
 
-O enunciado original do desafio está preservado em [docs/DESAFIO.md](docs/DESAFIO.md) e os casos de uso em [docs/use-cases.md](docs/use-cases.md). As escolhas técnicas, o diagnóstico do legado e as medições estão em [DECISOES.md](DECISOES.md).
+O enunciado original do desafio está preservado em [docs/DESAFIO.md](docs/DESAFIO.md) e os casos de uso em [docs/use-cases.md](docs/use-cases.md). As escolhas técnicas, o diagnóstico do legado e as medições estão em [DECISOES.md](DECISOES.md). O relato completo (problemas encontrados, o que foi resolvido, como e com quais padrões) está em [docs/ESTUDO-DE-CASO.md](docs/ESTUDO-DE-CASO.md).
 
 ## Estrutura
 
